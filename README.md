@@ -1,7 +1,7 @@
 [![Digital forensics and incident response by Juwon Bang in Tokyo](./assets/dfir-profile.png)](https://juwon1405.github.io/)
 
-I investigate security incidents and design detections in Tokyo. My field notes and open-source
-tools help other analysts trace a finding back to the evidence.
+I investigate security incidents and design detections in Tokyo. I built
+[Agentic-DFIR](https://github.com/Juwon1405/agentic-dfir) and write field notes on packet analysis and Windows forensics.
 
 **[Browse all guides and tools](https://juwon1405.github.io/#resources)** /
 [Projects](https://juwon1405.github.io/#systems) /
@@ -10,6 +10,23 @@ tools help other analysts trace a finding back to the evidence.
 [Email](mailto:juwon1405.jp@gmail.com)
 
 ### Field guides & tools
+
+**What did the second USB check add?**
+
+In a Windows lab, [finding F-013](https://github.com/Juwon1405/agentic-dfir/blob/a17e90b8a3c5ab5431f0da9f354f315082257f99/examples/out/ref-01/report.json#L28-L36) puts an IP KVM connection
+about three minutes before sign-in. The agent cites two USB history checks.
+
+<details>
+<summary>Compare the two calls</summary>
+
+[Both calls](https://github.com/Juwon1405/agentic-dfir/blob/a17e90b8a3c5ab5431f0da9f354f315082257f99/examples/out/ref-01/audit.jsonl#L2-L3) use `setupapi.dev.log` and the `SYSTEM` registry hive. The second call narrows
+the search to March 2026. It adds no new source.
+
+To check who used the KVM, I’d look for a session record on the KVM itself.
+
+[Read the Windows case](https://github.com/Juwon1405/agentic-dfir/blob/main/docs/case-ip-kvm.md) / [Explore Agentic-DFIR](https://github.com/Juwon1405/agentic-dfir)
+
+</details>
 
 **[Six checks before you trust a timeline](https://github.com/Juwon1405/GitNote/blob/main/Resources/field-notes-2026-12.md)**
 
@@ -35,10 +52,8 @@ to see why the second question reaches the log store first.
 
 ### Open-source projects
 
-- **[Agentic-DFIR](https://github.com/Juwon1405/agentic-dfir)** investigates a case through
-  [read-only tools](https://github.com/Juwon1405/agentic-dfir#architecture). Follow [finding F-013](https://github.com/Juwon1405/agentic-dfir/blob/a17e90b8a3c5ab5431f0da9f354f315082257f99/examples/out/ref-01/report.json#L28-L36)
-  back to the [two USB history checks](https://github.com/Juwon1405/agentic-dfir/blob/a17e90b8a3c5ab5431f0da9f354f315082257f99/examples/out/ref-01/audit.jsonl#L2-L3)
-  in a Windows lab.
+- **[Agentic-DFIR](https://github.com/Juwon1405/agentic-dfir)** uses [read-only tools](https://github.com/Juwon1405/agentic-dfir#architecture)
+  to investigate a case and links findings to the tool calls behind them.
 
 - **[Collector adapter](https://github.com/Juwon1405/agentic-dfir-collector-adapter)** prepares
   Velociraptor offline collections for Agentic-DFIR.
