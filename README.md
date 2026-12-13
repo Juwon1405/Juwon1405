@@ -63,7 +63,8 @@ to see why the second question reaches the log store first.
 ### Background
 
 I started in packet analysis in 2012, worked in infrastructure security and led incident response
-in banking. I now work as a senior DFIR specialist in Tokyo.
+in banking. I now lead a DFIR team in Tokyo and serve as principal architect for detection
+and response.
 
 <details>
 <summary>Book details and recognition</summary>
