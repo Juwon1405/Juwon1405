@@ -1,41 +1,60 @@
-[![Juwon Bang, digital forensics and incident response in Tokyo](./assets/juwon-bang.png)](https://juwon1405.github.io/)
+## Digital forensics & incident response
 
-I investigate security incidents in Tokyo. I build forensic tools so the next analyst can see
-exactly how I reached a conclusion.
+I investigate security incidents and design detections in Tokyo. My field notes and open-source
+tools help other analysts trace a finding back to the evidence.
 
-[Portfolio](https://juwon1405.github.io/) /
-[Email](mailto:juwon1405.jp@gmail.com) /
-[LinkedIn](https://linkedin.com/in/juwon-bang-194b53252) /
-[YouTube](https://www.youtube.com/c/DoubleS1405) /
-[doubles1405.com](https://doubles1405.com)
+**[Browse all guides and tools](https://juwon1405.github.io/#resources)** /
+[Projects](https://juwon1405.github.io/#systems) /
+[Writing](https://juwon1405.github.io/#writing) /
+[Background](https://juwon1405.github.io/#proof) /
+[Email](mailto:juwon1405.jp@gmail.com)
 
-## Open-source work
+### Field guides & tools
 
-**[Agentic-DFIR](https://github.com/Juwon1405/agentic-dfir)** gives a forensic agent read-only tools
-and records the calls behind each finding.
+| Topic | Guides, tools & labs |
+| :--- | :--- |
+| [Windows](https://juwon1405.github.io/#windows) | [Windows EVTX](https://github.com/Juwon1405/GitNote/blob/main/Resources/%5BCheatsheet%5D%20evtx-threat-hunting-2026.md) / [Hayabusa](https://github.com/Yamato-Security/hayabusa) |
+| [macOS & Linux](https://juwon1405.github.io/#unix) | [Unified Log](https://github.com/Juwon1405/GitNote/blob/main/Resources/%5BCheatsheet%5D%20macos-unified-log-triage.md) / [mac_apt](https://github.com/ydkhatri/mac_apt) |
+| [Cloud & identity](https://juwon1405.github.io/#identity) | [AWS & Entra ID](https://github.com/Juwon1405/GitNote/blob/main/Resources/%5BCheatsheet%5D%20cloud-dfir-aws-entra.md) / [LogonTracer](https://github.com/JPCERTCC/LogonTracer) |
+| [Memory & timelines](https://juwon1405.github.io/#timelines) | [Memory triage](https://github.com/Juwon1405/GitNote/blob/main/Resources/%5BCheatsheet%5D%20memory-forensics-vol3.md) / [Timesketch](https://github.com/google/timesketch) |
+| [Detection rules](https://juwon1405.github.io/#detection) | [Sigma rules](https://github.com/SigmaHQ/sigma) / [Zircolite](https://github.com/wagga40/Zircolite) |
+| [Labs & reading](https://juwon1405.github.io/#learning) | [Handbook labs](https://github.com/Juwon1405/claude-code-security-handbook) / [Windows lab](https://github.com/bluecapesecurity/PWF) |
 
-In the
-[sample report](https://github.com/Juwon1405/agentic-dfir/blob/main/examples/out/ref-01/report.json),
-follow the audit IDs for `F-013` to the
-[USB history checks](https://github.com/Juwon1405/agentic-dfir/blob/main/examples/out/ref-01/audit.jsonl)
-for that finding.
+[GitNote collection](https://github.com/Juwon1405/GitNote/tree/main/Resources) /
+[Annotated reading list](https://github.com/Juwon1405/GitNote/blob/main/Resources/awesome-stars.md) /
+[Starred repositories](https://github.com/Juwon1405?tab=stars)
 
-- [Collector adapter](https://github.com/Juwon1405/agentic-dfir-collector-adapter) converts
-  Velociraptor offline collections into the evidence layout Agentic-DFIR reads.
+### Open-source projects
 
-- [GitNote](https://github.com/Juwon1405/GitNote/blob/main/Resources/awesome-stars.md) is my
-  collection of security tools and research organized by topic.
+- **[Agentic-DFIR](https://github.com/Juwon1405/agentic-dfir)** investigates a case through
+  read-only tools. Follow [finding F-013](https://github.com/Juwon1405/agentic-dfir/blob/a17e90b8a3c5ab5431f0da9f354f315082257f99/examples/out/ref-01/report.json#L28-L36)
+  back to the [two USB history checks](https://github.com/Juwon1405/agentic-dfir/blob/a17e90b8a3c5ab5431f0da9f354f315082257f99/examples/out/ref-01/audit.jsonl#L2-L3)
+  in a Windows lab.
 
-## Writing and teaching
+- **[Collector adapter](https://github.com/Juwon1405/agentic-dfir-collector-adapter)** prepares
+  Velociraptor offline collections for Agentic-DFIR.
 
-- [What happened before the login?](https://github.com/Juwon1405/agentic-dfir/blob/main/docs/case-ip-kvm.md)
-  A Windows lab case about a USB device and the sign-in that followed.
+- **[GitNote](https://github.com/Juwon1405/GitNote)** collects my triage guides, detection
+  playbooks and research notes.
 
-- [What does read-only actually protect?](https://github.com/Juwon1405/agentic-dfir/blob/main/docs/threat-model.md)
-  A look at the permissions and limits of a forensic agent.
+### Writing & teaching
+
+- [Who was at the keyboard?](https://github.com/Juwon1405/agentic-dfir/blob/main/docs/case-ip-kvm.md)
+  How I compared USB history with Windows sign-ins in a lab.
+
+- [The limits of read-only access](https://github.com/Juwon1405/agentic-dfir/blob/main/docs/threat-model.md)
+  What a forensic agent can change and what its audit log can prove.
+
+- [Claude Code handbook labs](https://github.com/Juwon1405/claude-code-security-handbook)
+  Synthetic logs and exercises for my security analysis handbook in Korean.
 
 - [Network Attack Packet Analysis for Security Practitioners](https://www.yes24.com/Product/Goods/83538369)
-  is a book I co-authored on analyzing traffic captures. Freelec published it in Korean in 2019.
+  A guide to reading network captures that I co-authored in Korean. Freelec, 2019.
+
+### Background
+
+I started in packet analysis in 2012, worked in infrastructure security and led incident response
+in banking. I now work as a senior DFIR specialist in Tokyo.
 
 <details>
 <summary>Book details and recognition</summary>
@@ -81,3 +100,8 @@ Reading lists include [DFIR](https://github.com/stars/Juwon1405/lists/dfir),
 trading policy review and watch market research.
 
 </details>
+
+[Website](https://juwon1405.github.io/) /
+[LinkedIn](https://linkedin.com/in/juwon-bang-194b53252) /
+[YouTube](https://www.youtube.com/c/DoubleS1405) /
+[doubles1405.com](https://doubles1405.com)
