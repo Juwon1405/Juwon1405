@@ -130,5 +130,6 @@ trading policy review and watch market research.
 
 [Website](https://juwon1405.github.io/) /
 [LinkedIn](https://linkedin.com/in/juwon-bang-194b53252) /
+[X](https://x.com/Juwon1405_JP) /
 [YouTube](https://www.youtube.com/c/DoubleS1405) /
 [doubles1405.com](https://doubles1405.com)
