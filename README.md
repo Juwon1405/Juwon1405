@@ -1,4 +1,4 @@
-[![Juwon Bang, digital forensics and incident response in Tokyo](./assets/juwon-bang.png)](https://juwon1405.github.io/)
+[![Digital forensics and incident response by Juwon Bang in Tokyo](./assets/dfir-profile.png)](https://juwon1405.github.io/)
 
 I investigate security incidents and design detections in Tokyo. My field notes and open-source
 tools help other analysts trace a finding back to the evidence.
