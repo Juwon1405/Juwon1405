@@ -11,23 +11,32 @@ tools help other analysts trace a finding back to the evidence.
 
 ### Field guides & tools
 
+**[Six checks before you trust a timeline](https://github.com/Juwon1405/GitNote/blob/main/Resources/field-notes-2026-12.md)**
+
+One connection, two DNS questions, three rows. Try the
+[sample CSV](https://github.com/Juwon1405/GitNote/blob/main/Resources/timeline-example.csv)
+to see why the second question reaches the log store first.
+
 | Topic | Guides, tools & labs |
 | :--- | :--- |
 | [Windows](https://juwon1405.github.io/#windows) | [Windows EVTX](https://github.com/Juwon1405/GitNote/blob/main/Resources/%5BCheatsheet%5D%20evtx-threat-hunting-2026.md) / [Hayabusa](https://github.com/Yamato-Security/hayabusa) |
 | [macOS & Linux](https://juwon1405.github.io/#unix) | [Unified Log](https://github.com/Juwon1405/GitNote/blob/main/Resources/%5BCheatsheet%5D%20macos-unified-log-triage.md) / [mac_apt](https://github.com/ydkhatri/mac_apt) |
 | [Cloud & identity](https://juwon1405.github.io/#identity) | [AWS & Entra ID](https://github.com/Juwon1405/GitNote/blob/main/Resources/%5BCheatsheet%5D%20cloud-dfir-aws-entra.md) / [LogonTracer](https://github.com/JPCERTCC/LogonTracer) |
-| [Memory & timelines](https://juwon1405.github.io/#timelines) | [Memory triage](https://github.com/Juwon1405/GitNote/blob/main/Resources/%5BCheatsheet%5D%20memory-forensics-vol3.md) / [Timesketch](https://github.com/google/timesketch) |
-| [Detection rules](https://juwon1405.github.io/#detection) | [Sigma rules](https://github.com/SigmaHQ/sigma) / [Zircolite](https://github.com/wagga40/Zircolite) |
+| [Network & browser](https://juwon1405.github.io/#network) | [Zeek DNS logs](https://docs.zeek.org/en/current/reference/logs/dns.html) / [Browser cache](https://hindsig.ht/blog/hindsight-v2026-11-etags-hashes-and-leveldb-recovery/) |
+| [Log pipelines](https://juwon1405.github.io/#telemetry) | [ECS](https://www.elastic.co/docs/reference/ecs/ecs-event) / [OCSF](https://github.com/ocsf/ocsf-schema) / [OpenTelemetry](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.167.0/receiver/filelogreceiver/README.md#offset-tracking) |
+| [Detection rules](https://juwon1405.github.io/#detection) | [Sigma rules](https://github.com/SigmaHQ/sigma) / [pySigma](https://github.com/SigmaHQ/pySigma) / [Zircolite](https://github.com/wagga40/Zircolite) |
+| [Disk & memory](https://juwon1405.github.io/#artifacts) | [dfVFS](https://github.com/log2timeline/dfvfs) / [Plaso](https://github.com/log2timeline/plaso) / [Volatility 3](https://github.com/volatilityfoundation/volatility3) |
+| [Timeline analysis](https://juwon1405.github.io/#timelines) | [Memory triage](https://github.com/Juwon1405/GitNote/blob/main/Resources/%5BCheatsheet%5D%20memory-forensics-vol3.md) / [Timesketch](https://github.com/google/timesketch) |
 | [Labs & reading](https://juwon1405.github.io/#learning) | [Handbook labs](https://github.com/Juwon1405/claude-code-security-handbook) / [Windows lab](https://github.com/bluecapesecurity/PWF) |
 
 [GitNote collection](https://github.com/Juwon1405/GitNote/tree/main/Resources) /
-[Annotated reading list](https://github.com/Juwon1405/GitNote/blob/main/Resources/awesome-stars.md) /
+[12 projects and their releases](https://github.com/Juwon1405/GitNote/blob/main/Resources/awesome-stars.md) /
 [Starred repositories](https://github.com/Juwon1405?tab=stars)
 
 ### Open-source projects
 
 - **[Agentic-DFIR](https://github.com/Juwon1405/agentic-dfir)** investigates a case through
-  read-only tools. Follow [finding F-013](https://github.com/Juwon1405/agentic-dfir/blob/a17e90b8a3c5ab5431f0da9f354f315082257f99/examples/out/ref-01/report.json#L28-L36)
+  [read-only tools](https://github.com/Juwon1405/agentic-dfir#architecture). Follow [finding F-013](https://github.com/Juwon1405/agentic-dfir/blob/a17e90b8a3c5ab5431f0da9f354f315082257f99/examples/out/ref-01/report.json#L28-L36)
   back to the [two USB history checks](https://github.com/Juwon1405/agentic-dfir/blob/a17e90b8a3c5ab5431f0da9f354f315082257f99/examples/out/ref-01/audit.jsonl#L2-L3)
   in a Windows lab.
 
