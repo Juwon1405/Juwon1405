@@ -52,6 +52,8 @@ to see why the second question reaches the log store first.
 
 ### Open-source projects
 
+[![Agentic-DFIR. Read-only tools. Traceable findings.](https://raw.githubusercontent.com/Juwon1405/agentic-dfir/18e8f4d682f82f18f09895a24f5912fd219cfbaa/agentic-dfir-hero.png)](https://github.com/Juwon1405/agentic-dfir)
+
 - **[Agentic-DFIR](https://github.com/Juwon1405/agentic-dfir)** uses [read-only tools](https://github.com/Juwon1405/agentic-dfir#architecture)
   to investigate a case and links findings to the tool calls behind them.
 
